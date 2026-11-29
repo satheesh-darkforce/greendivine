@@ -47,7 +47,9 @@ if (!empty($landing['faqs'])) {
     $GLOBALS['gd_page_faqs']         = $landing['faqs'];
     $GLOBALS['gd_page_faqs_eyebrow'] = 'FAQ';
     $GLOBALS['gd_page_faqs_title']   = e($category['name']) . ' — <span>your questions, answered</span>';
-    $GLOBALS['gd_page_faqs_sub']     = 'Real questions our ' . strtolower($category['name']) . ' clients ask before they buy.';
+    $GLOBALS['gd_page_faqs_sub']     = ($landing['faq_sub'] ?? '') !== ''
+        ? $landing['faq_sub']
+        : 'Real questions our ' . strtolower($category['name']) . ' clients ask before they buy.';
 }
 ?>
 
@@ -259,7 +261,9 @@ include __DIR__ . '/../includes/festival-hero.php';
 $videosAboveAbout = !empty($landing['videos_above_about']);
 $renderVideos = function () use ($landing, $category) {
     $videos      = $landing['videos'] ?? [];
-    $videosTitle = 'Watch our <span>' . e(strtolower($category['name'])) . '</span> installs';
+    // optional per-page wording: 'videos_title_term' / 'videos_title_suffix' (SEO copy)
+    $videosTitle = 'Watch our <span>' . e($landing['videos_title_term'] ?? strtolower($category['name'])) . '</span> installs'
+                 . e($landing['videos_title_suffix'] ?? '');
     $videosLede  = 'Short, unedited walkthroughs of finished projects across Bangalore.';
     include __DIR__ . '/../includes/video-showcase.php';
 
@@ -387,7 +391,7 @@ if (!empty($landing['show_reviews']) && $reviewsAboveAbout) $renderReviews();
     <div class="text-center mb-5 gd-reveal">
       <span class="gd-eyebrow">Shop</span>
       <h2 id="cat-products" class="gd-section-title">
-        Top picks in <span><?= e($category['name']) ?></span>
+        Top picks in <span><?= e($landing['shop_title_term'] ?? $category['name']) ?></span>
       </h2>
       <p class="text-muted mb-0">Hand-picked products from this range. Tap a card to view full specs.</p>
     </div>
@@ -510,7 +514,7 @@ if (!empty($landing['show_reviews']) && $reviewsAboveAbout) $renderReviews();
   <div class="container">
     <div class="gd-cat-cta-card gd-reveal">
       <div class="gd-cat-cta-text">
-        <h2 class="h3 mb-2">Ready to start your <?= e(strtolower($category['name'])) ?> project?</h2>
+        <h2 class="h3 mb-2">Ready to start your <?= e($landing['cta_title_term'] ?? strtolower($category['name'])) ?> project?</h2>
         <p class="mb-0 opacity-90">
           Free site visit in Bangalore. Transparent, written quote within 24 hours.
         </p>
@@ -526,6 +530,23 @@ if (!empty($landing['show_reviews']) && $reviewsAboveAbout) $renderReviews();
     </div>
   </div>
 </section>
+
+<!-- =================== JSON-LD: Service (optional, per landing page) =================== -->
+<?php if (!empty($landing['schema_service']['name'])): $svc = $landing['schema_service']; ?>
+<script type="application/ld+json">
+<?= json_encode([
+    '@context'    => 'https://schema.org',
+    '@type'       => 'Service',
+    'name'        => $svc['name'],
+    'serviceType' => $svc['serviceType'] ?? '',
+    'url'         => $site['base_url'] . '/' . $category['slug'],   // this page's own (canonical) URL
+    'description' => $svc['description'] ?? '',
+    'provider'    => ['@type' => 'Organization', 'name' => $site['name'], 'url' => $site['base_url']],
+    'areaServed'  => ['@type' => 'City', 'name' => 'Bangalore'],
+], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_HEX_TAG) ?>
+
+</script>
+<?php endif; ?>
 
 <!-- =================== JSON-LD: ItemList + FAQPage =================== -->
 <?php if (!empty($products)): ?>

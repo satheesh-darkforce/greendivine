@@ -1,15 +1,15 @@
 <?php
-/* Managed by admin console — last saved 2026-10-29T17:03:48+01:00 */
+/* Managed by admin console — last saved 2026-11-29T13:44:32+01:00 */
 return array (
   'eyebrow' => 'Sports & Play Turf',
   'h1' => 'Turf Installations within 24hrs',
-  'hero_sub' => 'Box-cricket arenas, football turfs, gym flooring and rooftop play zones — heavy-duty, FIFA-grade turf supplied and installed by Green Divine across Bangalore.',
+  'hero_sub' => 'Box-cricket arenas, football turfs, gym flooring and rooftop play zones — heavy-duty, FIFA-grade turf supplied and installed by Green Divine, a trusted turf construction company in Bangalore.',
   'hero_image' => 'lp-sports-hero-aerial.jpg',
   'hero_alt' => 'Aerial view of a caged multi-sport turf court installed by Green Divine',
   'tagline' => 'Stadium-grade turf, engineered to take a beating.',
-  'meta_title' => 'Sports Turf & Box-Cricket Turf Installation in Bangalore | Green Divine',
-  'meta_desc' => 'Box-cricket, football and multi-sport turf installation in Bangalore. FIFA-grade monofilament turf, shock pads, line markings and drainage. Free site visit.',
-  'intro' => '<p>Sports turf lives a hard life — studs, slides, sun and thousands of footfalls a week. That\'s why our arenas use monofilament, high-density turf over an engineered shock pad, with sand-and-rubber infill tuned for ball roll and joint safety. From a rooftop box-cricket pitch to a full 5-a-side football turf, we handle base, drainage, turf, infill and line markings end-to-end.</p>',
+  'meta_title' => 'Turf Construction Company in Bangalore | Green Divine',
+  'meta_desc' => 'Green Divine is a turf construction company in Bangalore offering artificial turf construction, turf building and outdoor turf solutions for sports grounds and recreational spaces.',
+  'intro' => '<p>Sports turf lives a hard life — studs, slides, sun and thousands of footfalls a week. That\'s why, as turf builders in Bangalore, our arenas use monofilament, high-density turf over an engineered shock pad, with sand-and-rubber infill tuned for ball roll and joint safety. From a rooftop box-cricket pitch to a full 5-a-side football turf, we handle base, drainage, turf, infill and line markings end-to-end.</p>',
   'hero_points' => 
   array (
     0 => 'FIFA-grade monofilament, high-density turf',
@@ -140,7 +140,7 @@ return array (
     array (
       'eyebrow' => 'For operators',
       'title' => 'Sports-Venue Partner Rates',
-      'sub' => 'Building a turf business? Get operator pricing, layout design and maintenance support.',
+      'sub' => 'Building a turf business? Get operator pricing, layout design and maintenance support from our team of artificial turf suppliers in Bangalore.',
       'image' => 'lp-sports-ad-court.jpg',
       'cta' => 
       array (
@@ -288,4 +288,12 @@ return array (
   'show_reviews' => true,
   'reviews_above_about' => true,
   'quote_form_endpoint' => 'https://script.google.com/macros/s/AKfycbzv7hMqs77bDXbf8Xe-hSKdDoHgp_P8aca5SjHhbD-flibZgqS1QaCSCwVxseJKEziq/exec',
+  'og_description' => 'Looking for turf builders in Bangalore? Green Divine offers professional turf construction and artificial turf solutions for sports grounds and outdoor spaces.',
+  'schema_service' => 
+  array (
+    'name' => 'Turf Construction Services in Bangalore',
+    'serviceType' => 'Turf Construction and Artificial Turf Installation',
+    'description' => 'Green Divine offers turf construction, artificial turf building and turf development solutions for sports grounds and outdoor spaces in Bangalore.',
+  ),
+  'robots' => 'index, follow',
 );

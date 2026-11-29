@@ -1,15 +1,15 @@
 <?php
-/* Managed by admin console — last saved 2026-10-06T20:01:09+02:00 */
+/* Managed by admin console — last saved 2026-11-29T17:49:08+01:00 */
 return array (
   'eyebrow' => 'Living Walls',
-  'h1' => 'Vertical Gardens & Living Walls',
-  'hero_sub' => 'Modular living-wall systems and zero-maintenance preserved-moss panels — designed, planted and installed by Green Divine for Bangalore homes, offices and hotels.',
+  'h1' => 'Vertical Garden Bangalore – Vertical Gardens & Living Walls',
+  'hero_sub' => 'Modular living-wall systems and zero-maintenance preserved-moss panels — designed, planted and installed by Green Divine, a trusted vertical garden supplier in Bangalore, for homes, offices and hotels.',
   'hero_image' => 'lp-vg-hero-living-room.jpg',
   'hero_alt' => 'Luxury living room with a floor-to-ceiling artificial vertical garden wall',
   'tagline' => 'Turn any wall into a living, breathing canvas.',
-  'meta_title' => 'Vertical Gardens & Living Walls in Bangalore | Green Divine',
-  'meta_desc' => 'Modular living walls and preserved-moss panels for offices, lobbies, restaurants and homes in Bangalore. Free design, drip-irrigation included, in-house install.',
-  'intro' => '<p>A vertical garden is the cheapest way to add a window to a room — suddenly a blank wall has light, motion and breath. Our two systems cover both ends: a <strong>modular living wall</strong> with built-in drip irrigation for spaces that get indirect light, and <strong>preserved-moss panels</strong> that need zero water and zero light for boardrooms, basements and low-light corners.</p>',
+  'meta_title' => 'Vertical Garden Supplier in Bangalore | Green Divine',
+  'meta_desc' => 'Green Divine provides vertical garden solutions in Bangalore, including artificial vertical gardens and vertical garden supply for homes, offices, commercial spaces and walls.',
+  'intro' => '<p>A vertical garden is the cheapest way to add a window to a room — suddenly a blank wall has light, motion and breath. Whether you want a Vertical garden Bangalore living wall or an artificial vertical garden Bangalore panel, our two systems cover both ends: a <strong>modular living wall</strong> with built-in drip irrigation for spaces that get indirect light, and <strong>preserved-moss panels</strong> that need zero water and zero light for boardrooms, basements and low-light corners.</p>',
   'hero_points' => 
   array (
     0 => 'Two systems: living wall or zero-maintenance moss',
@@ -228,4 +228,11 @@ return array (
       'title' => 'Dense green wall in a living room',
     ),
   ),
+  'shop_title_term' => 'Artificial Vertical Gardens',
+  'videos_title_term' => 'vertical garden',
+  'videos_title_suffix' => ' across Bangalore',
+  'cta_title_term' => 'vertical garden Bangalore',
+  'faq_sub' => 'Real questions our clients ask our vertical garden supplier in Bangalore before they buy.',
+  'og_description' => 'Transform your walls with vertical garden solutions in Bangalore. Green Divine offers artificial vertical gardens and vertical garden solutions for residential and commercial spaces.',
+  'robots' => 'index, follow',
 );

@@ -7,6 +7,9 @@ $site     = $DATA['site'];
 $title    = $pageMeta['title']       ?? $site['name'];
 $desc     = $pageMeta['description'] ?? $site['tagline'];
 $canon    = $pageMeta['canonical']   ?? $site['base_url'];
+// Social cards can carry their own description; otherwise they reuse the meta one.
+$ogDesc   = ($pageMeta['og_description'] ?? '') !== '' ? $pageMeta['og_description'] : $desc;
+$robots   = $pageMeta['robots'] ?? '';
 $ogImage  = $pageMeta['image']       ?? ($DATA['config']['og_default'] ?? '');
 // If $ogImage is absolute already, use as-is; else prefix base_url so
 // social crawlers get a fully-qualified URL.
@@ -18,13 +21,14 @@ $ogAbsolute = preg_match('#^https?://#i', $ogImage) ? $ogImage : $site['base_url
 
 <title><?= e($title) ?></title>
 <meta name="description" content="<?= e($desc) ?>">
-<link rel="canonical" href="<?= e($canon) ?>">
+<?php if ($robots !== ''): ?><meta name="robots" content="<?= e($robots) ?>">
+<?php endif; ?><link rel="canonical" href="<?= e($canon) ?>">
 
 <!-- Open Graph -->
 <meta property="og:type"        content="website">
 <meta property="og:site_name"   content="<?= e($site['name']) ?>">
 <meta property="og:title"       content="<?= e($title) ?>">
-<meta property="og:description" content="<?= e($desc) ?>">
+<meta property="og:description" content="<?= e($ogDesc) ?>">
 <meta property="og:url"         content="<?= e($canon) ?>">
 <meta property="og:image"       content="<?= e($ogAbsolute) ?>">
 

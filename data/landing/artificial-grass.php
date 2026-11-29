@@ -1,15 +1,15 @@
 <?php
-/* Managed by admin console — last saved 2026-10-06T20:01:09+02:00 */
+/* Managed by admin console — last saved 2026-11-29T13:44:32+01:00 */
 return array (
   'eyebrow' => 'Synthetic Turf',
   'h1' => 'Artificial Grass in Bangalore',
-  'hero_sub' => 'Premium UV-stable turf that stays lush all year — installed by Green Divine in homes, balconies, play areas and offices across Bangalore.',
+  'hero_sub' => 'Premium UV-stable turf that stays lush all year — supplied and installed by Green Divine, a trusted artificial grass supplier in Bangalore, in homes, balconies, play areas and offices.',
   'hero_image' => 'lp-grass-hero-rooftop.jpg',
   'hero_alt' => 'Rooftop terrace at sunset finished in lush artificial grass with outdoor lounge seating',
   'tagline' => 'Real-grass look. Real-world ready.',
-  'meta_title' => 'Artificial Grass in Bangalore | Premium Synthetic Turf — Green Divine',
-  'meta_desc' => 'Premium UV-stable artificial grass for lawns, balconies, terraces and play areas in Bangalore. Genuine guarantee, in-house install, free site visit.',
-  'intro' => '<p>Modern artificial grass is nothing like the plastic mats of a decade ago. Our multi-tone, UV-stabilised yarn replicates a healthy, freshly-mowed lawn — even in close-up — while drainage, infill and pile heights are engineered for Bangalore\'s climate. Whether it\'s an 80 sqft balcony or a 20,000 sqft corporate lawn, every install is handled by our own crew and backed by a genuine guarantee.</p>',
+  'meta_title' => 'Artificial Grass Supplier & Installation Bangalore | Green Divine',
+  'meta_desc' => 'Green Divine provides artificial grass supply and installation in Bangalore. Explore artificial turf solutions for gardens, terraces, lawns and commercial outdoor spaces.',
+  'intro' => '<p>Modern artificial grass is nothing like the plastic mats of a decade ago. Our multi-tone, UV-stabilised yarn replicates a healthy, freshly-mowed lawn — even in close-up — while drainage, infill and pile heights are engineered for Bangalore\'s climate. As an artificial grass dealer in Bangalore, we make sure that whether it\'s an 80 sqft balcony or a 20,000 sqft corporate lawn, every artificial grass installation in Bangalore is handled by our own crew and backed by a genuine guarantee.</p>',
   'hero_points' => 
   array (
     0 => '4-tone realistic yarn — looks like the real thing',
@@ -228,4 +228,12 @@ return array (
       'title' => 'Apartment community lawn',
     ),
   ),
+  'og_description' => 'Get artificial grass supply and installation in Bangalore from Green Divine. Quality artificial turf solutions for gardens, terraces, lawns and outdoor spaces.',
+  'schema_service' => 
+  array (
+    'name' => 'Artificial Grass Supply and Installation in Bangalore',
+    'serviceType' => 'Artificial Grass Supply and Installation',
+    'description' => 'Green Divine provides artificial grass supply, artificial turf products and artificial grass installation services for residential and commercial spaces in Bangalore.',
+  ),
+  'robots' => 'index, follow',
 );

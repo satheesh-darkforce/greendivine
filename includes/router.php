@@ -204,6 +204,9 @@ function gd_resolve_route(string $route): array {
                         'description' => $landing['meta_desc']  ?? $category['desc'],
                         'canonical'   => $site['base_url'] . '/' . $category['slug'],
                         'image'       => gd_img($landing['hero_image'] ?? $category['image'], 'categories'),
+                        // optional per-page SEO extras (landing data)
+                        'og_description' => $landing['og_description'] ?? null,
+                        'robots'         => $landing['robots'] ?? null,
                     ],
                 ];
             }
