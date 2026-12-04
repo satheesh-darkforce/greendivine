@@ -1,7 +1,294 @@
 <?php
-/* Managed by admin console — last saved 2026-11-18T15:27:33+01:00 */
+/* Managed by admin console — last saved 2026-12-04T17:39:45+01:00 */
 return array (
   0 => 
+  array (
+    'author' => 'Green Divine Team',
+    'date' => '2026-12-04',
+    'tldr' => '',
+    'key_takeaways' => 
+    array (
+    ),
+    'tags' => 
+    array (
+    ),
+    'pull_quote' => 
+    array (
+      'text' => '',
+      'author' => '',
+    ),
+    'gallery' => 
+    array (
+    ),
+    'faqs' => 
+    array (
+    ),
+    'references' => 
+    array (
+    ),
+    'slug' => 'artificial-grass-for-bangalore-homes',
+    'title' => 'Tired of Maintaining a Natural Lawn? Why Artificial Grass Is a Practical Alternative for Bangalore Homes',
+    'excerpt' => 'Maintaining a beautiful green lawn sounds wonderful until you experience the effort behind it. Regular watering, mowing, trimming, fertilising and dealing with dry patches can make lawn maintenance a time-consuming responsibility for homeowners.',
+    'meta_title' => 'Artificial Grass for Bangalore Homes | Benefits & Uses',
+    'meta_desc' => 'Tired of maintaining your natural lawn? Discover how artificial grass in Bangalore helps transform balconies, terraces and gardens with less maintenance.',
+    'cta_category' => 'artificial-grass',
+    'read_min' => 6,
+    'body' => '<p class="lead">Maintaining a beautiful green lawn sounds wonderful until you experience the effort behind it. Regular watering, mowing, trimming, fertilising and dealing with dry patches can make lawn maintenance a time-consuming responsibility for homeowners.</p>
+<p>In a city like Bangalore, where homeowners want attractive outdoor spaces without spending hours maintaining them, keeping a natural lawn in perfect condition can become challenging.</p>
+<p>Whether you have a small backyard, a spacious garden, a terrace or an apartment balcony, maintaining natural grass requires consistent attention.</p>
+<figure><img src="/assets/images/blog/artificial-grass-bangalore-home-garden-lawn.jpg" alt="Artificial grass lawn in a home garden beside a small water feature" loading="lazy"></figure>
+<p>But what if you could enjoy a lush green appearance throughout the year without the regular maintenance associated with natural grass?</p>
+<h3>Artificial grass offers a practical alternative for homeowners looking to create beautiful green spaces with less maintenance.</h3>
+<p>Let\'s understand why artificial grass is becoming a popular option for residential spaces in Bangalore.</p>
+<h2>1. Tired of Watering Your Lawn Every Day?</h2>
+<p>One of the biggest challenges of maintaining natural grass is regular watering. During warmer periods, lawns may require more frequent watering to prevent the grass from drying out.</p>
+<p>For busy homeowners, maintaining a proper watering schedule can become inconvenient.</p>
+<p>Artificial grass eliminates the need for regular watering to maintain its green appearance. You don\'t have to worry about daily irrigation or spending extra time keeping the lawn hydrated.</p>
+<p>Occasional rinsing may still be required to remove dust and dirt, but the overall water requirement is significantly lower.</p>
+<p>If you are considering upgrading your outdoor space, explore our <a href="/artificial-grass">artificial grass collection</a> to find suitable options for your home.</p>
+<h2>2. Struggling with Dry Patches and Uneven Grass Growth?</h2>
+<p>Have you noticed certain areas of your lawn turning brown while other sections remain green?</p>
+<p>Natural grass growth can be affected by several factors, including:</p>
+<ul>
+<li>Uneven sunlight exposure.</li>
+<li>Poor soil conditions.</li>
+<li>Inconsistent watering.</li>
+<li>Heavy foot traffic.</li>
+<li>Seasonal weather changes.</li>
+</ul>
+<p>These issues can make your lawn look patchy and unattractive.</p>
+<p>Artificial grass provides a more consistent green appearance across the installed area. Since it doesn\'t depend on soil conditions or natural growth, you don\'t have to worry about bare patches developing in the same way as a natural lawn.</p>
+<p>It is particularly useful for balconies, terraces and spaces where growing natural grass may be difficult.</p>
+<h2>3. Don\'t Have Time for Regular Lawn Maintenance?</h2>
+<p>Between work, family responsibilities and everyday activities, finding time for gardening isn\'t always easy.</p>
+<figure><img src="/assets/images/blog/artificial-grass-side-garden-lawn.jpg" alt="Artificial grass lawn along the side garden of a house" loading="lazy"></figure>
+<p>Natural lawns require regular attention, including mowing, fertilising, weed removal, watering and repairing damaged grass sections.</p>
+<p>Artificial grass reduces many of these maintenance activities.</p>
+<p>You don\'t need a lawn mower, regular fertilisers or frequent trimming to maintain its appearance. Occasional brushing and cleaning help keep the surface looking neat.</p>
+<p>For homeowners who want a green outdoor space without making gardening a regular responsibility, artificial grass can be a convenient option.</p>
+<h2>4. Want a Green Garden Even in Limited Spaces?</h2>
+<p>Not every Bangalore home has a large garden or enough ground space for natural grass.</p>
+<p>Many apartments have small balconies, terraces and compact outdoor areas that homeowners want to make more attractive.</p>
+<p>Artificial grass can be installed in different residential spaces, including:</p>
+<ul>
+<li>Apartment balconies.</li>
+<li>Rooftop terraces.</li>
+<li>Small backyard gardens.</li>
+<li>Garden pathways.</li>
+<li>Outdoor seating areas.</li>
+<li>Home play areas.</li>
+</ul>
+<p>It can also be installed over suitable existing surfaces such as concrete, tiles and pavers, provided the base and drainage are properly prepared.</p>
+<p>If you are planning a balcony makeover or terrace renovation, <a href="/artificial-grass">explore artificial grass for residential spaces</a> to discover suitable options.</p>
+<h2>5. Worried About Mud and Mess During Monsoon?</h2>
+<p>Natural lawns can become muddy and uneven during rainy weather, especially in areas with poor drainage or heavy foot traffic.</p>
+<p>This can result in muddy footwear, dirty floors and additional cleaning work.</p>
+<p>A properly installed artificial grass system with suitable drainage backing and base preparation can help water drain through the surface.</p>
+<p>However, proper installation is important. The underlying surface must also allow water to drain away effectively.</p>
+<p>For Bangalore homeowners looking to create cleaner and more manageable outdoor spaces, artificial grass can be worth considering.</p>
+<h2>6. Is Artificial Grass Suitable for Bangalore\'s Weather?</h2>
+<p>Weather conditions are an important consideration when choosing artificial grass for outdoor installation.</p>
+<p>Bangalore experiences sunny days as well as seasonal rainfall. Continuous exposure to sunlight can affect the colour and appearance of low-quality synthetic turf over time.</p>
+<p>When choosing artificial grass, consider these features:</p>
+<p><strong>UV Stabilisation:</strong> Helps the grass fibres resist fading caused by prolonged sunlight exposure.</p>
+<p><strong>Efficient Drainage:</strong> Permeable backing allows water to pass through the turf when installed over a properly prepared base.</p>
+<p><strong>Durable Fibres:</strong> Quality synthetic fibres help maintain the grass\'s appearance under regular residential use.</p>
+<p><strong>Natural Appearance:</strong> Multi-tone grass fibres create a more realistic lawn-like appearance compared to basic single-colour options.</p>
+<p>Choosing the right artificial grass based on your installation area and usage can make a significant difference in long-term performance.</p>
+<h2>7. Is Artificial Grass Worth Considering for Your Home?</h2>
+<p>Artificial grass is not simply about creating a green-looking space. It is about reducing the everyday effort involved in maintaining an outdoor area.</p>
+<p>Natural grass requires regular watering, mowing, fertilising and soil care. Artificial grass, on the other hand, does not require regular watering or mowing and generally needs only occasional cleaning and brushing.</p>
+<p>It also provides a consistent green appearance without depending on soil conditions or natural growth.</p>
+<p>The right choice depends on your budget, preferences, available space and intended usage.</p>
+<p>If you enjoy gardening and maintaining natural plants, natural grass may still be suitable. But if your priority is a green-looking space with less routine maintenance, artificial grass is a practical alternative.</p>
+<h2>8. How to Choose the Right Artificial Grass for Your Home?</h2>
+<p>Before purchasing artificial grass, don\'t choose a product based on appearance or price alone.</p>
+<p>Consider these important factors:</p>
+<p><strong>Pile Height:</strong> Choose a suitable grass height depending on whether it is for a balcony, garden or recreational area.</p>
+<p><strong>Density:</strong> Check the fibre density to understand how full and natural the grass looks.</p>
+<p><strong>UV Protection:</strong> Choose UV-stabilised grass for outdoor installations.</p>
+<p><strong>Drainage:</strong> Check the backing and drainage arrangement, particularly for terraces and balconies.</p>
+<p><strong>Installation Quality:</strong> Proper surface preparation, seam bonding and finishing are important for a durable installation.</p>
+<p><strong>Intended Usage:</strong> Choose a product that suits your expected foot traffic and application.</p>
+<p>Taking these factors into account will help you make a better purchasing decision.</p>
+<p>You can <a href="/artificial-grass">browse Green Divine\'s artificial grass products</a> to explore available options for different residential and commercial applications.</p>
+<h2>Why Choose Green Divine for Artificial Grass in Bangalore?</h2>
+<p>If you are planning to transform your home garden, balcony or terrace, Green Divine offers artificial grass solutions for different residential and commercial applications.</p>
+<p>With realistic multi-tone yarn, UV-stabilised options and drainage-friendly backing, Green Divine helps homeowners create attractive green spaces suited to their requirements.</p>
+<p>Whether you want to upgrade a small apartment balcony or transform a large residential lawn, choosing the right product and installation approach is important.</p>
+<p>Explore the <a href="/artificial-grass">artificial grass range from Green Divine</a> and find a suitable option for your space.</p>
+<h2>Final Thoughts</h2>
+<p>Maintaining a natural lawn can take considerable time, water and effort. For homeowners who want to enjoy a green outdoor space without the regular responsibilities of lawn care, artificial grass is worth exploring.</p>
+<p>From apartment balconies and rooftop terraces to backyard gardens and outdoor seating areas, it offers a convenient way to improve the appearance of different spaces.</p>
+<p>Instead of spending your weekends mowing, watering and repairing your lawn, you can spend more time enjoying your outdoor space.</p>
+<h3>Ready to transform your outdoor space?</h3>
+<p>Discover quality <a href="/artificial-grass">artificial grass in Bangalore</a> with Green Divine and explore options for your home, garden or terrace.</p>',
+    'image' => 'artificial-grass-for-bangalore-homes-cover.jpg',
+  ),
+  1 => 
+  array (
+    'author' => 'Green Divine Team',
+    'date' => '2026-12-04',
+    'tldr' => '',
+    'key_takeaways' => 
+    array (
+    ),
+    'tags' => 
+    array (
+    ),
+    'pull_quote' => 
+    array (
+      'text' => '',
+      'author' => '',
+    ),
+    'gallery' => 
+    array (
+    ),
+    'faqs' => 
+    array (
+    ),
+    'references' => 
+    array (
+    ),
+    'slug' => 'vertical-garden-solutions-bangalore',
+    'title' => 'No Space for a Garden? How Vertical Gardens Can Transform Your Bangalore Home',
+    'excerpt' => 'Would you love to have a beautiful green garden at home but struggle with limited space? Do you have an empty balcony wall, dull entrance or plain office wall that needs a makeover?',
+    'meta_title' => 'Vertical Garden in Bangalore | Artificial & Living Walls',
+    'meta_desc' => 'Looking for a vertical garden in Bangalore? Explore artificial garden panels, living walls and preserved moss solutions for homes and offices with Green Divine.',
+    'cta_category' => 'artificial-vertical-garden',
+    'read_min' => 7,
+    'body' => '<p class="lead">Would you love to have a beautiful green garden at home but struggle with limited space? Do you have an empty balcony wall, dull entrance or plain office wall that needs a makeover?</p>
+<p>In a growing city like Bangalore, creating space for traditional gardens can be challenging. Apartments often have limited outdoor areas, while maintaining natural plants requires regular watering, pruning, sunlight and care.</p>
+<p>For homeowners and businesses looking to introduce greenery without occupying valuable floor space, vertical gardens offer an attractive solution.</p>
+<p>Whether you want a natural living wall, an artificial vertical garden or a decorative green wall for your office, there are different options to suit your space and maintenance preferences.</p>
+<p>Let\'s explore how vertical gardens can solve common space and maintenance problems.</p>
+<h2>1. Don\'t Have Enough Space for a Traditional Garden?</h2>
+<p>One of the biggest challenges for apartment residents in Bangalore is limited gardening space.</p>
+<p>You may have a small balcony or compact outdoor area, but creating a traditional garden with multiple pots and planters can occupy valuable floor space.</p>
+<figure><img src="/assets/images/blog/vertical-garden-entrance-door-wall.jpg" alt="Artificial vertical garden wall around a wooden entrance door" loading="lazy"></figure>
+<p>A vertical garden makes use of unused wall space instead.</p>
+<p>You can transform:</p>
+<ul>
+<li>Empty balcony walls.</li>
+<li>Apartment entrance walls.</li>
+<li>Small courtyard walls.</li>
+<li>Terrace boundary walls.</li>
+<li>Outdoor seating areas.</li>
+<li>Indoor feature walls.</li>
+</ul>
+<p>Instead of filling your floor with multiple planters, you can create a beautiful green backdrop using vertical garden panels or modular living wall systems.</p>
+<p>Explore <a href="/artificial-vertical-garden">vertical garden solutions for homes in Bangalore</a> from Green Divine and discover ways to transform unused walls into attractive green spaces.</p>
+<h2>2. Struggling to Maintain Natural Plants?</h2>
+<p>Natural vertical gardens can look beautiful, but maintaining them requires consistent attention.</p>
+<p>Plants may need regular watering, pruning, fertilising and suitable sunlight. Improper watering or unsuitable growing conditions can cause leaves to dry out or plants to lose their appearance.</p>
+<p>For people with busy work schedules or homeowners who travel frequently, maintaining a natural garden can become difficult.</p>
+<p>There are two alternatives worth considering:</p>
+<figure><img src="/assets/images/blog/vertical-garden-staircase-feature-wall.jpg" alt="Vertical garden feature wall with an opening beside a spiral staircase" loading="lazy"></figure>
+<p><strong>Artificial Vertical Gardens:</strong> These provide a decorative green appearance without regular watering, pruning or fertilising. Occasional cleaning is generally sufficient.</p>
+<p><strong>Preserved Moss Panels:</strong> These offer a natural-textured decorative appearance without requiring regular watering or sunlight.</p>
+<p>If you prefer a living green wall, modular living wall systems with built-in drip irrigation can also help simplify watering.</p>
+<p>Choosing the right system depends on how much maintenance you are comfortable managing.</p>
+<h2>3. Does Your Balcony or Entrance Look Dull and Empty?</h2>
+<p>A plain wall can make an otherwise attractive home feel incomplete.</p>
+<p>Adding vertical garden panels can introduce colour, texture and greenery to an empty wall.</p>
+<p>They can be used to enhance:</p>
+<ul>
+<li>Main entrance walls.</li>
+<li>Balcony backgrounds.</li>
+<li>Outdoor dining spaces.</li>
+<li>Garden seating corners.</li>
+<li>Staircase walls.</li>
+<li>Residential compound walls.</li>
+</ul>
+<p>You can also combine decorative greenery with suitable lighting, wooden finishes or wall signage to create an attractive feature wall.</p>
+<p>A well-designed green wall can improve the visual appeal of your home without requiring major structural changes.</p>
+<p>Check out <a href="/artificial-vertical-garden">artificial vertical garden panels for home decoration</a> to explore decorative options for your walls.</p>
+<h2>4. Want a Green Office Without Increasing Maintenance Work?</h2>
+<p>Office environments often have empty walls that could benefit from a decorative upgrade.</p>
+<p>However, maintaining live plants in commercial spaces can require additional time, resources and proper arrangements.</p>
+<p>Vertical gardens can introduce greenery into commercial environments while making better use of available wall space.</p>
+<p>They are suitable for:</p>
+<ul>
+<li>Office reception walls.</li>
+<li>Meeting room feature walls.</li>
+<li>Corporate entrances.</li>
+<li>Restaurant interiors.</li>
+<li>Hotel reception areas.</li>
+<li>Retail showrooms.</li>
+<li>Clinics and salons.</li>
+</ul>
+<p>For offices with suitable light and water arrangements, modular living walls can create a natural green feature.</p>
+<p>For low-light spaces such as boardrooms and basements, preserved moss panels can be an alternative that does not require watering or sunlight.</p>
+<p>A thoughtfully designed green wall can create a welcoming visual environment for employees, customers and visitors.</p>
+<figure><img src="/assets/images/blog/vertical-garden-autumn-tone-wall-panel.jpg" alt="Artificial vertical garden panel with orange, green and purple foliage" loading="lazy"></figure>
+<h2>5. Worried About Plants Drying Out When You Travel?</h2>
+<p>One common problem with natural gardening is maintaining plants when you are away from home.</p>
+<p>If you travel frequently for work or holidays, arranging regular watering and plant care can become inconvenient.</p>
+<p>Green Divine offers modular living wall systems with built-in drip irrigation and a water reservoir designed to provide approximately 3–4 weeks of watering autonomy on a single fill, depending on the system and conditions.</p>
+<p>Alternatively, preserved moss panels offer a decorative greenery option that requires no watering or sunlight.</p>
+<p>This means you can choose a vertical garden system based on your lifestyle and maintenance preferences.</p>
+<p>Explore <a href="/artificial-vertical-garden">low-maintenance vertical garden options</a> for your home or commercial space.</p>
+<h2>6. Worried That Installing a Green Wall Will Damage Your Existing Wall?</h2>
+<p>Many homeowners hesitate to install vertical gardens because they are concerned about moisture, leakage and wall damage.</p>
+<p>This is an important consideration, particularly when installing a living wall indoors.</p>
+<p>A properly designed installation should consider:</p>
+<ul>
+<li>Wall condition and structural suitability.</li>
+<li>Mounting and support arrangements.</li>
+<li>Moisture protection.</li>
+<li>Water drainage.</li>
+<li>Irrigation system placement.</li>
+<li>Access for future maintenance.</li>
+</ul>
+<p>Green Divine\'s living wall systems use a back-frame and vapour barrier to help protect the wall behind the installation.</p>
+<p>For outdoor applications, suitable weatherproof framing and installation arrangements are also important.</p>
+<p>Before installation, a site assessment helps determine the right system and preparation required for your wall.</p>
+<h2>7. Artificial Vertical Garden vs Natural Living Wall: Which Should You Choose?</h2>
+<p>Not every green wall solution works the same way. Your choice should depend on the appearance you want and the amount of maintenance you can manage.</p>
+<h3>Artificial Vertical Garden</h3>
+<p>Artificial garden panels are suitable for people who want decorative greenery without regular plant care. They do not require irrigation or sunlight to maintain their appearance.</p>
+<h3>Natural Living Wall</h3>
+<p>A modular living wall uses real plants to create a natural green feature. It requires suitable lighting, irrigation and ongoing plant care.</p>
+<h3>Preserved Moss Wall</h3>
+<p>Preserved moss panels offer a natural-textured decorative finish without requiring regular watering or sunlight. They are particularly useful for indoor decorative applications.</p>
+<p>Before choosing, consider your available space, lighting conditions, budget and maintenance expectations.</p>
+<h2>8. How to Choose the Right Vertical Garden for Your Space?</h2>
+<p>Before purchasing a vertical garden, consider these important factors:</p>
+<p><strong>Indoor or Outdoor Placement:</strong> Choose a system designed for the location where you plan to install it.</p>
+<p><strong>Maintenance Requirements:</strong> Decide whether you prefer artificial greenery, preserved moss or a living wall with real plants.</p>
+<p><strong>Wall Dimensions:</strong> Measure the available wall area to estimate the required panels or modules.</p>
+<p><strong>Lighting Conditions:</strong> Natural living walls need suitable light conditions, while artificial and preserved moss options have different requirements.</p>
+<p><strong>Water and Drainage:</strong> Living wall installations require proper irrigation and moisture management.</p>
+<p><strong>Design and Appearance:</strong> Consider leaf varieties, colour combinations, panel density and the overall design of your space.</p>
+<p><strong>Installation Quality:</strong> Proper mounting, framing and finishing help create a neat and durable installation.</p>
+<p>Taking these factors into account can help you select a vertical garden that suits your home or business.</p>
+<h2>Why Choose Green Divine for Vertical Gardens in Bangalore?</h2>
+<p>If you are planning to upgrade your balcony, entrance, office or commercial property, Green Divine offers vertical garden solutions for different decorative and landscaping applications.</p>
+<p>From modular living wall systems to artificial vertical garden panels and preserved moss options, Green Divine helps transform plain walls into attractive green features.</p>
+<p>What makes Green Divine worth considering?</p>
+<ul>
+<li>Modular living wall systems.</li>
+<li>Artificial vertical garden panel options.</li>
+<li>Preserved moss panels for low-maintenance decorative spaces.</li>
+<li>Indoor and outdoor solutions.</li>
+<li>Built-in drip irrigation for living wall systems.</li>
+<li>Customised designs for different wall dimensions.</li>
+<li>Professional installation support in Bangalore.</li>
+<li>Free site visits in Bangalore.</li>
+</ul>
+<p>Whether you are designing a small apartment balcony or creating a decorative green wall for a commercial property, choosing the right product and installation approach is important.</p>
+<p>Explore <a href="/artificial-vertical-garden">Green Divine\'s vertical garden collection</a> to discover suitable greenery solutions for your space.</p>
+<h2>Final Thoughts</h2>
+<p>Limited space, busy schedules and regular plant maintenance can make traditional gardening difficult for many Bangalore homeowners.</p>
+<p>But creating a green space doesn\'t always require a traditional garden.</p>
+<p>Vertical gardens provide an attractive way to transform unused walls into beautiful green features. Whether you choose artificial garden panels, preserved moss or a natural living wall, there is a solution for different spaces and maintenance preferences.</p>
+<p>From apartment balconies and residential entrances to office receptions and commercial interiors, vertical gardens can help improve the appearance of your surroundings.</p>
+<h3>Ready to transform your plain walls into beautiful green spaces?</h3>
+<p>Discover <a href="/artificial-vertical-garden">artificial vertical gardens and living wall solutions from Green Divine</a>.</p>
+<p>Visit our website to explore the collection and request a free site visit in Bangalore.</p>',
+    'image' => 'vertical-garden-solutions-bangalore-cover.jpg',
+  ),
+  2 => 
   array (
     'author' => 'Green Divine Team',
     'date' => '2026-11-18',
@@ -75,7 +362,7 @@ return array (
 <p>Give your empty walls a fresh green appearance with Green Divine.</p>',
     'image' => 'vertical-garden-bangalore-cover.jpg',
   ),
-  1 => 
+  3 => 
   array (
     'author' => 'Green Divine Team',
     'date' => '2026-11-18',
@@ -158,7 +445,7 @@ return array (
 <p>Give your sports facility a reliable playing surface with Green Divine.</p>',
     'image' => 'artificial-sports-turf-bangalore-cover.jpg',
   ),
-  2 => 
+  4 => 
   array (
     'slug' => 'artificial-grass-problems-mistakes-to-avoid',
     'title' => 'Artificial Grass Problems: 10 Common Mistakes to Avoid Before Buying and Installing Synthetic Turf',
@@ -348,7 +635,7 @@ return array (
     ),
     'image' => 'artificial-grass-problems-cover.jpg',
   ),
-  3 => 
+  5 => 
   array (
     'slug' => 'how-vertical-gardens-transform-small-spaces',
     'title' => 'How Vertical Gardens Can Transform Small Spaces',
@@ -578,7 +865,7 @@ return array (
     ),
     'image' => 'vertical-gardens-small-spaces-cover.jpg',
   ),
-  4 => 
+  6 => 
   array (
     'slug' => 'the-rise-of-vertical-gardens',
     'title' => 'The Rise of Vertical Gardens in Indian Homes',
@@ -671,7 +958,7 @@ return array (
     ),
     'image' => 'gd-services-vertical-garden.jpg',
   ),
-  5 => 
+  7 => 
   array (
     'slug' => 'artificial-grass-myths-busted',
     'title' => '5 Artificial Grass Myths — Busted',
@@ -752,7 +1039,7 @@ return array (
     ),
     'cta_category' => 'artificial-grass',
   ),
-  6 => 
+  8 => 
   array (
     'slug' => 'rooftop-garden-checklist',
     'title' => 'The 7-Point Rooftop Garden Checklist',
@@ -829,7 +1116,7 @@ return array (
     ),
     'cta_category' => 'landscaping',
   ),
-  7 => 
+  9 => 
   array (
     'slug' => 'best-low-maintenance-indoor-plants',
     'title' => '8 Indoor Plants That Survive Even the Busiest Homes',
