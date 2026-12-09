@@ -304,8 +304,10 @@ $renderGallery = function () use ($landing, $category, $slideSrc) {
 /* Customer reviews carousel (includes/reviews.php) — only on landing pages
    with 'show_reviews' => true (currently only __sports). Reviews tied to this
    category's products come first, then the site-wide ones. Shown near the
-   final CTA, or up here above About when 'reviews_above_about' => true. */
-$reviewsAboveAbout = !empty($landing['reviews_above_about']);
+   final CTA, up here above About when 'reviews_above_about' => true, or
+   straight after the hero when 'reviews_after_hero' => true (that one wins). */
+$reviewsAfterHero  = !empty($landing['reviews_after_hero']);
+$reviewsAboveAbout = $reviewsAfterHero || !empty($landing['reviews_above_about']);
 $renderReviews = function () use ($category) {
     global $DATA;
     $catProducts = array_column(array_filter($DATA['products'] ?? [],
@@ -321,9 +323,10 @@ $renderReviews = function () use ($category) {
     include __DIR__ . '/../includes/reviews.php';
 };
 
+if (!empty($landing['show_reviews']) && $reviewsAfterHero) $renderReviews();
 if ($videosAboveAbout)  $renderVideos();
 if ($galleryAboveAbout) $renderGallery();
-if (!empty($landing['show_reviews']) && $reviewsAboveAbout) $renderReviews();
+if (!empty($landing['show_reviews']) && $reviewsAboveAbout && !$reviewsAfterHero) $renderReviews();
 ?>
 
 <!-- =================== INTRO =================== -->

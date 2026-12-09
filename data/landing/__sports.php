@@ -287,6 +287,7 @@ return array (
   'hero_quote_form' => true,
   'show_reviews' => true,
   'reviews_above_about' => true,
+  'reviews_after_hero' => true,
   'quote_form_endpoint' => 'https://script.google.com/macros/s/AKfycbzv7hMqs77bDXbf8Xe-hSKdDoHgp_P8aca5SjHhbD-flibZgqS1QaCSCwVxseJKEziq/exec',
   'og_description' => 'Looking for turf builders in Bangalore? Green Divine offers professional turf construction and artificial turf solutions for sports grounds and outdoor spaces.',
   'schema_service' => 

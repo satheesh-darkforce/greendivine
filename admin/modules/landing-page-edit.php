@@ -73,6 +73,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $in['quote_form_endpoint'] = trim((string)($_POST['quote_form_endpoint'] ?? ''));
     $in['show_reviews']        = !empty($_POST['show_reviews']);
     $in['reviews_above_about'] = !empty($_POST['reviews_above_about']);
+    $in['reviews_after_hero']  = !empty($_POST['reviews_after_hero']);
 
     // YouTube Shorts: one per line, "<url or id> | <caption>". Lines without a
     // recognisable 11-character video id are dropped.
@@ -310,6 +311,12 @@ require __DIR__ . '/../inc/layout-top.php';
       <input class="form-check-input" type="checkbox" name="reviews_above_about" value="1" id="reviews_above_about" <?= $rvTop ? 'checked' : '' ?>>
       <label class="form-check-label" for="reviews_above_about">Show the testimonials above the About section</label>
       <div class="form-text">Unticked: they appear near the bottom, just before the final call-to-action.</div>
+    </div>
+    <?php $rvHero = $old ? !empty($old['reviews_after_hero']) : !empty($landing['reviews_after_hero']); ?>
+    <div class="form-check mt-2 ms-4">
+      <input class="form-check-input" type="checkbox" name="reviews_after_hero" value="1" id="reviews_after_hero" <?= $rvHero ? 'checked' : '' ?>>
+      <label class="form-check-label" for="reviews_after_hero">Show the testimonials right after the hero section</label>
+      <div class="form-text">Overrides the option above: the testimonials become the first section under the hero.</div>
     </div>
   </div>
 
