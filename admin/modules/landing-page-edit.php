@@ -74,6 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $in['show_reviews']        = !empty($_POST['show_reviews']);
     $in['reviews_above_about'] = !empty($_POST['reviews_above_about']);
     $in['reviews_after_hero']  = !empty($_POST['reviews_after_hero']);
+    $in['stats_after_hero']    = !empty($_POST['stats_after_hero']);
 
     // YouTube Shorts: one per line, "<url or id> | <caption>". Lines without a
     // recognisable 11-character video id are dropped.
@@ -317,6 +318,12 @@ require __DIR__ . '/../inc/layout-top.php';
       <input class="form-check-input" type="checkbox" name="reviews_after_hero" value="1" id="reviews_after_hero" <?= $rvHero ? 'checked' : '' ?>>
       <label class="form-check-label" for="reviews_after_hero">Show the testimonials right after the hero section</label>
       <div class="form-text">Overrides the option above: the testimonials become the first section under the hero.</div>
+    </div>
+    <?php $stHero = $old ? !empty($old['stats_after_hero']) : !empty($landing['stats_after_hero']); ?>
+    <div class="form-check mt-3">
+      <input class="form-check-input" type="checkbox" name="stats_after_hero" value="1" id="stats_after_hero" <?= $stHero ? 'checked' : '' ?>>
+      <label class="form-check-label" for="stats_after_hero">Show the numbers strip (stats) right after the hero section</label>
+      <div class="form-text">Unticked: it appears after the Benefits section.</div>
     </div>
   </div>
 

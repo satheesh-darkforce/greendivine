@@ -301,6 +301,31 @@ $renderGallery = function () use ($landing, $category, $slideSrc) {
     <?php
 };
 
+/* Stats strip ("60+ Arenas Built" …) — normally after Benefits; a landing page with
+   'stats_after_hero' => true (currently only __sports) shows it straight after the hero. */
+$statsAfterHero = !empty($landing['stats_after_hero']);
+$renderStats = function () use ($landing) {
+    if (empty($landing['stats'])) return;
+    ?>
+<section class="gd-cat-stats py-5" aria-label="Numbers">
+  <div class="container">
+    <?php /* justify-content-center so a landing page with three stats
+             stays centred instead of hanging off the left edge. */ ?>
+    <div class="row text-center g-4 justify-content-center">
+      <?php foreach ($landing['stats'] as $s): ?>
+        <div class="col-6 col-md-3">
+          <div class="gd-stat-num">
+            <span data-counter="<?= (int)$s['number'] ?>">0</span><?= e($s['suffix']) ?>
+          </div>
+          <div class="gd-stat-label"><?= e($s['label']) ?></div>
+        </div>
+      <?php endforeach; ?>
+    </div>
+  </div>
+</section>
+    <?php
+};
+
 /* Customer reviews carousel (includes/reviews.php) — only on landing pages
    with 'show_reviews' => true (currently only __sports). Reviews tied to this
    category's products come first, then the site-wide ones. Shown near the
@@ -323,6 +348,7 @@ $renderReviews = function () use ($category) {
     include __DIR__ . '/../includes/reviews.php';
 };
 
+if ($statsAfterHero) $renderStats();
 if (!empty($landing['show_reviews']) && $reviewsAfterHero) $renderReviews();
 if ($videosAboveAbout)  $renderVideos();
 if ($galleryAboveAbout) $renderGallery();
@@ -369,24 +395,7 @@ if (!empty($landing['show_reviews']) && $reviewsAboveAbout && !$reviewsAfterHero
 </section>
 
 <!-- =================== STATS STRIP =================== -->
-<?php if (!empty($landing['stats'])): ?>
-<section class="gd-cat-stats py-5" aria-label="Numbers">
-  <div class="container">
-    <?php /* justify-content-center so a landing page with three stats
-             stays centred instead of hanging off the left edge. */ ?>
-    <div class="row text-center g-4 justify-content-center">
-      <?php foreach ($landing['stats'] as $s): ?>
-        <div class="col-6 col-md-3">
-          <div class="gd-stat-num">
-            <span data-counter="<?= (int)$s['number'] ?>">0</span><?= e($s['suffix']) ?>
-          </div>
-          <div class="gd-stat-label"><?= e($s['label']) ?></div>
-        </div>
-      <?php endforeach; ?>
-    </div>
-  </div>
-</section>
-<?php endif; ?>
+<?php if (!$statsAfterHero) $renderStats(); ?>
 
 <!-- =================== FEATURED PRODUCTS =================== -->
 <section class="py-5" aria-labelledby="cat-products">
