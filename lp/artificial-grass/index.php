@@ -18,8 +18,8 @@ $lp = [
     'sub'     => 'Soft, pet-safe, UV-stable grass for balconies, lawns and terraces. Free site visit and a no-obligation quote.',
     'points'  => ['4-tone realistic yarn', 'Pet & child safe — lead-free', 'Drainage-ready backing', 'UV-stabilised, 10-year colour fastness'],
     'cta'     => 'Get Free Quote',
-    'image'   => 'grass-hero.webp',
-    'alt'     => 'Rooftop terrace finished in artificial grass with outdoor seating at sunset',
+    'bg'      => 'grass-bg', // grass-bg-lg.webp (desktop) / grass-bg-sm.webp (phone)
+    'alt'     => 'Villa lawn in artificial grass installed by Green Divine',
   ],
   'form' => [
     'title'        => 'Get a free quote',

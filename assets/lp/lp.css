@@ -66,21 +66,22 @@ h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
 
 /* ---------- hero ---------- */
 .lp-hero {
-  color: #fff; padding: 48px 0 56px;
-  background: radial-gradient(1200px 500px at 10% 0%, #2c7a3c 0%, transparent 60%),
-              linear-gradient(135deg, var(--lp-green-950), var(--lp-green-700));
+  position: relative; isolation: isolate; overflow: hidden;
+  color: #fff; padding: 64px 0 72px; background: var(--lp-green-950);
+}
+/* Real installation photo behind the hero; the overlay keeps the white text readable. */
+.lp-hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.lp-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(90deg, rgba(6,28,12,.88) 0%, rgba(6,28,12,.72) 45%, rgba(6,28,12,.35) 100%);
 }
 .lp-hero-grid {
-  display: grid; gap: 28px 40px; align-items: start;
+  display: grid; gap: 28px 40px; align-items: center;
   grid-template-columns: minmax(0, 1fr) 380px;
-  grid-template-areas: "copy form" "img form";
+  grid-template-areas: "copy form";
 }
-.lp-hero-copy { grid-area: copy; }
+.lp-hero-copy { grid-area: copy; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
 .lp-hero-form { grid-area: form; }
-.lp-hero-img {
-  grid-area: img; width: 100%; aspect-ratio: 1200 / 520; height: auto; object-fit: cover;
-  border-radius: var(--lp-radius); box-shadow: 0 24px 50px -26px rgba(0,0,0,.7);
-}
 .lp-chip {
   display: inline-block; padding: .3em .8em; border-radius: 99px; background: rgba(255,255,255,.14);
   font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
@@ -211,7 +212,8 @@ select.lp-input:invalid { color: #7c8c80; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 991.98px) {
-  .lp-hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "form" "img"; }
+  .lp-hero-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "form"; }
+  .lp-hero::before { background: linear-gradient(180deg, rgba(6,28,12,.86) 0%, rgba(6,28,12,.74) 60%, rgba(6,28,12,.6) 100%); }
   .lp-trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lp-reviews, .lp-why, .lp-cards-3, .lp-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lp-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
@@ -226,7 +228,7 @@ select.lp-input:invalid { color: #7c8c80; }
   .lp-bar-phone span { display: none; }
   .lp-bar-phone { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: var(--lp-green-100); }
   .lp-brand small { display: none; }
-  .lp-hero { padding: 32px 0 40px; }
+  .lp-hero { padding: 36px 0 40px; }
   .lp-hero-points { grid-template-columns: minmax(0, 1fr); }
   .lp-actions .lp-btn { flex: 1 1 auto; }
   .lp-form-card { padding: 18px; }

@@ -18,8 +18,8 @@ $lp = [
     'sub'     => 'Natural or artificial green walls for homes, offices and cafes. Free design consultation and site visit.',
     'points'  => ['Live or maintenance-free options', 'Custom sizes & designs', 'Hidden drip irrigation', 'Installed in a single day'],
     'cta'     => 'Get Free Design',
-    'image'   => 'vg-hero.webp',
-    'alt'     => 'Living room with a full-height green wall behind the sofas',
+    'bg'      => 'vg-bg', // vg-bg-lg.webp (desktop) / vg-bg-sm.webp (phone)
+    'alt'     => 'Garden seating area with a green wall installed by Green Divine',
   ],
   'form' => [
     'title'        => 'Get a free design & quote',

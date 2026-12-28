@@ -21,6 +21,11 @@ $waText   = rawurlencode($lp['whatsapp_text'] ?? 'Hi Green Divine, I would like 
 $waUrl    = 'https://wa.me/' . $site['whatsapp'] . '?text=' . $waText;
 $telUrl   = 'tel:' . $site['phone'];
 $year     = date('Y');
+$logo     = $img('logo-96.webp'); // 5 KB copy of the 132 KB site logo, shown at 40 px
+$heroBg   = $lp['hero']['bg'];
+$heroSrcset = $img($heroBg . '-sm.webp') . ' 640w, ' . $img($heroBg . '-lg.webp') . ' 1600w';
+$lpCss    = (string)@file_get_contents(__DIR__ . '/../assets/lp/lp.css');
+$iconsCss = gd_asset('/assets/vendor/bootstrap-icons-1.11.3/bootstrap-icons.css');
 
 /* One lead form, used in the hero (full) and in the closing call-back strip (phone only). */
 $leadForm = function (string $variant) use ($lp, $endpoint, $site, $telUrl) {
@@ -252,11 +257,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:site_name" content="<?= e($site['name']) ?>">
 <meta property="og:title" content="<?= e($lp['meta_title']) ?>">
 <meta property="og:description" content="<?= e($lp['meta_desc']) ?>">
-<meta property="og:image" content="<?= e(GD_ORIGIN . $img($lp['hero']['image'])) ?>">
-<link rel="icon" type="image/png" href="<?= e(gd_img($DATA['config']['logo'])) ?>">
-<link rel="preload" as="image" href="<?= e($img($lp['hero']['image'])) ?>" fetchpriority="high">
-<link rel="stylesheet" href="<?= e(gd_asset('/assets/vendor/bootstrap-icons-1.11.3/bootstrap-icons.css')) ?>">
-<link rel="stylesheet" href="<?= e(gd_asset('/assets/lp/lp.css')) ?>">
+<meta property="og:image" content="<?= e(GD_ORIGIN . $img($heroBg . '-lg.webp')) ?>">
+<link rel="icon" type="image/webp" href="<?= e($logo) ?>">
+<link rel="preload" as="image" href="<?= e($img($heroBg . '-lg.webp')) ?>" fetchpriority="high"
+      imagesrcset="<?= e($heroSrcset) ?>" imagesizes="100vw">
+<?php /* Page CSS is inlined (saves a round trip before first paint); the icon font loads without blocking. */ ?>
+<style><?= $lpCss ?></style>
+<link rel="preload" as="style" href="<?= e($iconsCss) ?>" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="<?= e($iconsCss) ?>"></noscript>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -267,7 +275,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="lp-bar">
   <div class="lp-wrap lp-bar-inner">
     <div class="lp-brand">
-      <img src="<?= e(gd_img($DATA['config']['logo'])) ?>" alt="" width="40" height="40">
+      <img src="<?= e($logo) ?>" alt="" width="40" height="40">
       <span><strong><?= e($site['name']) ?></strong><small><?= e($site['tagline']) ?></small></span>
     </div>
     <nav class="lp-bar-actions" aria-label="Contact">
@@ -280,6 +288,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main>
   <section class="lp-hero">
+    <img class="lp-hero-bg" src="<?= e($img($heroBg . '-lg.webp')) ?>" srcset="<?= e($heroSrcset) ?>" sizes="100vw"
+         alt="<?= e($lp['hero']['alt']) ?>" width="1600" height="800" fetchpriority="high" decoding="async">
     <div class="lp-wrap lp-hero-grid">
       <div class="lp-hero-copy">
         <span class="lp-chip"><?= e($lp['hero']['eyebrow']) ?></span>
@@ -298,8 +308,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="lp-form-lede">Free site visit • Reply within 24 hours</p>
         <?php $leadForm('hero'); ?>
       </div>
-      <img class="lp-hero-img" src="<?= e($img($lp['hero']['image'])) ?>" alt="<?= e($lp['hero']['alt']) ?>"
-           width="1400" height="607" fetchpriority="high" decoding="async">
     </div>
   </section>
 
